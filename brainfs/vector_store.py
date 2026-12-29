@@ -35,7 +35,7 @@ class VectorStore:
         self.database.append(item)
         self._cache_dirty = True
 
-    def add_items_batch(self, texts: list[str], vectors: list[ArrayLike]) -> None:
+    def add_items_batch(self, texts: list[str], vectors: Sequence[ArrayLike]) -> None:
         """Add multiple items efficiently."""
         if len(texts) != len(vectors):
             raise ValueError("Number of texts and vectors must match")
