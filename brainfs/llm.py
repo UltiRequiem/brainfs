@@ -64,7 +64,7 @@ Answer:"""
                 temperature=0.1,
             )
 
-            return response.choices[0].message.content.strip()
+            return (response.choices[0].message.content or "").strip()
 
         except Exception as e:
             return f"Error generating answer: {e}"
