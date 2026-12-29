@@ -8,15 +8,15 @@ authors = [
 dependencies = [
     "click>=8.0.0",
     "rich>=13.0.0",
-    "pypdf>=6.10.2",
+    "pypdf>=7.2.0",
     "python-docx>=1.1.0",
     "markdown>=3.5.0",
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.2",
     "openai>=1.0.0",
-    "nltk>=3.8.0",
+    "nltk>=3.10.4",
     "numpy>=1.21.0",
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 
 [project.scripts]
 brainfs = "brainfs.cli:main"
@@ -25,7 +25,7 @@ brainfs = "brainfs.cli:main"
 dev = [
     "ruff>=0.1.0",
     "ty>=0.0.11",
-    "pre-commit>=3.0.0",
+    "pre-commit>=3.0.0; python_version >= '3.11'",
 ]
 
 [build-system]
@@ -106,7 +106,7 @@ directory = "htmlcov"
 dev = [
     "ruff>=0.1.0",
     "ty>=0.0.11",
-    "pre-commit>=3.0.0",
+    "pre-commit>=3.0.0; python_version >= '3.11'",
     "pytest>=7.0.0",
     "pytest-cov>=4.0.0",
 ]
